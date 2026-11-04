@@ -89,41 +89,7 @@
 
 \vspace{1cm}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\zadanie[Mandelstam variables]
 
-Consider $2\to2$ scattering in three configurations, usually denoted as 
-s-channel, t-channel and u-channel. Write out formula for $q^{2}$ of the 
-mediator, and calculate their sum: $q_{s}^{2}+q_{t}^{2}+q_{u}^{2}$.
-
-%add picture
-\begin{center}
-\includegraphics[width=0.6\textwidth]{s_t_u_diagrams.png}
-\end{center}
-
-{\bf Hint:} Use the four-momentum conservation.
-
-\begin{solution}
-
-Mandelstam variables are defined as follows:
-\begin{align*}
-  q_s^2 &= (p_1 + p_2)^2 = (p_3 + p_4)^{2} \\
-  q_t^2 &= (p_1 - p_3)^2 = (p_2 - p_4)^2 \\
-  q_u^2 &= (p_1 - p_4)^2 = (p_2 - p_3)^2 \\
-\end{align*}
-
-The sum:
-\begin{align*}
-  (q_s^2 + q_t^2 + q_u^2) =& (p_1 + p_2)^2 + (p_1 - p_3)^2 + (p_1 - p_4)^2 = \\
-  =& p_1^2 + p_2^2 + 2p_1\cdot p_2 + p_1^2 + p_3^2 - 2p_1\cdot p_3 + p_1^2 + p_4^2 - 2p_1\cdot p_4 = \\
-  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot p_2 - 2p_1\cdot p_3 - 2p_1\cdot p_4 = \\
-  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot (p_2 - p_3 - p_4) = \\
-  & || p_{1} + p_2 = p_3 + p_4 \Rightarrow p_2 - p_3 - p_4 = -p_1 || \\
-  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 - 2p_1^2 = p_1^2 + p_2^2 + p_3^2 + p_4^2 = \\
-  & m_{1}^2 + m_2^2 + m_3^2 + m_4^2
-\end{align*}
-
-
-\end{solution}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \zadanie[Perurbative series]
@@ -178,3 +144,43 @@ Theory}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \end{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\zadanie[Mandelstam variables]
+
+Consider $2\to2$ scattering in three configurations, usually denoted as 
+s-channel, t-channel and u-channel. Write out formula for $q^{2}$ of the 
+mediator, and calculate their sum: $q_{s}^{2}+q_{t}^{2}+q_{u}^{2}$.
+
+%add picture
+\begin{center}
+\includegraphics[width=0.6\textwidth]{s_t_u_diagrams.png}
+\end{center}
+
+{\bf Hint:} Use the four-momentum conservation.
+
+\begin{solution}
+
+Mandelstam variables are defined as follows:
+\begin{align*}
+  q_s^2 &= (p_1 + p_2)^2 = (p_3 + p_4)^{2} \\
+  q_t^2 &= (p_1 - p_3)^2 = (p_2 - p_4)^2 \\
+  q_u^2 &= (p_1 - p_4)^2 = (p_2 - p_3)^2 \\
+\end{align*}
+
+The sum:
+\begin{align*}
+  (q_s^2 + q_t^2 + q_u^2) =& (p_1 + p_2)^2 + (p_1 - p_3)^2 + (p_1 - p_4)^2 = \\
+  =& p_1^2 + p_2^2 + 2p_1\cdot p_2 + p_1^2 + p_3^2 - 2p_1\cdot p_3 + p_1^2 + p_4^2 - 2p_1\cdot p_4 = \\
+  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot p_2 - 2p_1\cdot p_3 - 2p_1\cdot p_4 = \\
+  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot (p_2 - p_3 - p_4) = \\
+  & || p_{1} + p_2 = p_3 + p_4 \Rightarrow p_2 - p_3 - p_4 = -p_1 || \\
+  =& 3p_1^2 + p_2^2 + p_3^2 + p_4^2 - 2p_1^2 = p_1^2 + p_2^2 + p_3^2 + p_4^2 = \\
+  & m_{1}^2 + m_2^2 + m_3^2 + m_4^2
+\end{align*}
+
+
+\end{solution}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
